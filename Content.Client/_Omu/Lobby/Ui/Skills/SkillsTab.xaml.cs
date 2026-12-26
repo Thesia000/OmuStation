@@ -120,8 +120,7 @@ public sealed partial class SkillsTab : BoxContainer
             row.Bar.ToolTip = Loc.GetString("skill-allocation-level", ("level", row.Allocated));
             row.LevelLabel.Text = row.Allocated.ToString();
             row.Minus.Disabled = row.Allocated == 0;
-            row.Plus.Disabled = remaining <= 0;
-            row.Plus.Disabled = row.Allocated + 1 > _maxPointsInSkill;
+            row.Plus.Disabled = remaining <= 0 || row.Allocated + 1 > _maxPointsInSkill;
             row.Warning.Visible = !AppliesToTopJobs(row);
         }
 
