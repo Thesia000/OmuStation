@@ -117,6 +117,7 @@
     ToolSkill: 8
     Medical: 8
     Endurance: 4
+    Janitorial: 8
   ignoredHyperspecialisation: [ Cargo, Combat, Command, Engineering, Medical, Endurance, ToolSkill ]
   departments: [ CentralCommand ]
   commands: [ CentralCommand ]
@@ -145,7 +146,6 @@
   - Chaplain
   - Chef
   - Clown
-  - Janitor
   - Lawyer
   - Librarian
   - Mime
@@ -156,6 +156,14 @@
   - TramDriver
   - RadioHost
   - PartyMaker
+  departments: [ Crew ]
+
+- type: jobSkills
+  id: Janitorial
+  jobs:
+  - Janitor
+  skills:
+    Janitorial: 4
   departments: [ Crew ]
 
 - type: jobSkills
@@ -251,6 +259,7 @@
     ToolSkill: 4
     Medical: 4
     Endurance: 2
+    Janitorial: 4
   departments: [ Silicon ]
   commands: [ Silicon ]
 
@@ -488,6 +497,7 @@
     ToolSkill: 6
     Medical: 6
     Endurance: 3
+    Janitorial: 6
   ignoredHyperspecialisation: [ Cargo, Combat, Command, Engineering, Medical, Endurance, ToolSkill ]
   departments: [ CentralCommand ]
   commands: [ CentralCommand ]
