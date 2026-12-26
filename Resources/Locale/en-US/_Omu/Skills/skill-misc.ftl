@@ -1,1 +1,4 @@
 skill-requirment-unmet = You do not know how to use this item
+
+trait-skill-hyperfixation-name = Hyperfixation
+trait-skill-hyperfixation-desc = You are hyperfixated in your current job increasing your skill in said job but leading you to be worse in everything else. (plus 1 to job skills minus 1 to the other skills)
